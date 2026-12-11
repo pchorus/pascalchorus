@@ -139,6 +139,12 @@ const others = computed(() =>
   color: var(--text-soft);
 }
 
+@media (max-width: 40rem) {
+  .feature {
+    padding: var(--space-l) var(--space-m);
+  }
+}
+
 @media (max-width: 60rem) {
   .list__row {
     grid-template-columns: 1fr;

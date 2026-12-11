@@ -80,6 +80,8 @@ html {
 
 body {
   margin: 0;
+  /* Rückfallebene: nichts darf seitlich aus dem Bildschirm ragen */
+  overflow-x: clip;
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
@@ -116,6 +118,9 @@ h3 {
   line-height: 1.08;
   letter-spacing: -0.025em;
   text-wrap: balance;
+  /* Lange deutsche Komposita (Datenschutzerklärung, Dokumentenstrecke) dürfen auf schmalen Bildschirmen trennen */
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 
 h1 strong,

@@ -109,4 +109,10 @@ const { t } = useI18n();
     padding: var(--space-l) var(--space-m);
   }
 }
+
+@media (max-width: 40rem) {
+  .case--featured {
+    padding: var(--space-l) var(--space-m);
+  }
+}
 </style>
