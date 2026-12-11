@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T14:57:34+00:00",
+  "title": "Design System: Pascal Chorus – Software-Entwicklung",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Kartenpapier",
+        "canonical": "oklch(94.5% 0.011 118)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252522",
+          "#41433d",
+          "#60625b",
+          "#81837c",
+          "#a4a69f",
+          "#c8cac5",
+          "#eeefed"
+        ]
+      },
+      "paper-raised": {
+        "role": "neutral",
+        "displayName": "Erhabenes Papier",
+        "canonical": "oklch(92.2% 0.015 123)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242621",
+          "#40433c",
+          "#5f6359",
+          "#80847a",
+          "#a3a69e",
+          "#c8cac4",
+          "#eeefec"
+        ]
+      },
+      "forest": {
+        "role": "neutral",
+        "displayName": "Waldgrün",
+        "canonical": "oklch(27.2% 0.019 161)",
+        "tonalRamp": [
+          "#090c0a",
+          "#202723",
+          "#3b453f",
+          "#58655e",
+          "#79867f",
+          "#9da8a2",
+          "#c3ccc7",
+          "#ecefed"
+        ]
+      },
+      "forest-raised": {
+        "role": "neutral",
+        "displayName": "Erhabenes Waldgrün",
+        "canonical": "oklch(31.1% 0.021 161)",
+        "tonalRamp": [
+          "#090c0a",
+          "#202723",
+          "#3a453f",
+          "#57655d",
+          "#78867e",
+          "#9ba9a1",
+          "#c2ccc6",
+          "#ebf0ed"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Weiche Tinte",
+        "canonical": "oklch(37.2% 0.023 160)",
+        "tonalRamp": [
+          "#090c0a",
+          "#1f2723",
+          "#39453e",
+          "#57655d",
+          "#77877e",
+          "#9ba9a1",
+          "#c2ccc6",
+          "#ebf0ed"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Gedämpftes Grün",
+        "canonical": "oklch(45.1% 0.026 158)",
+        "tonalRamp": [
+          "#090c0a",
+          "#1f2722",
+          "#38463d",
+          "#56665c",
+          "#76877d",
+          "#9aa9a0",
+          "#c1ccc5",
+          "#ebf0ed"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Feldlinie",
+        "canonical": "oklch(84.4% 0.023 129)",
+        "tonalRamp": [
+          "#0a0c09",
+          "#23261f",
+          "#3f4439",
+          "#5d6456",
+          "#7e8577",
+          "#a1a89a",
+          "#c6cbc1",
+          "#edefeb"
+        ]
+      },
+      "moss": {
+        "role": "primary",
+        "displayName": "Moosgrün",
+        "canonical": "oklch(44.3% 0.059 170)",
+        "tonalRamp": [
+          "#050d0a",
+          "#102b22",
+          "#234b3e",
+          "#3d6c5c",
+          "#5e8e7d",
+          "#86b0a0",
+          "#b3d1c5",
+          "#e5f2ed"
+        ]
+      },
+      "moss-bright": {
+        "role": "primary",
+        "displayName": "Helles Moosgrün",
+        "canonical": "oklch(51.7% 0.070 169)",
+        "tonalRamp": [
+          "#050e0a",
+          "#0b2c21",
+          "#1b4c3c",
+          "#356e5a",
+          "#57907b",
+          "#80b29e",
+          "#afd3c4",
+          "#e4f2ec"
+        ]
+      },
+      "mint": {
+        "role": "primary",
+        "displayName": "Lichtung (Moos auf Waldgrund)",
+        "canonical": "oklch(78.4% 0.068 165)",
+        "tonalRamp": [
+          "#050d09",
+          "#0e2b20",
+          "#1f4c3a",
+          "#386d58",
+          "#5a8f79",
+          "#82b19c",
+          "#b1d2c2",
+          "#e5f2ec"
+        ]
+      },
+      "mint-bright": {
+        "role": "primary",
+        "displayName": "Helle Lichtung",
+        "canonical": "oklch(85.9% 0.052 165)",
+        "tonalRamp": [
+          "#060d0a",
+          "#152a21",
+          "#2a4a3c",
+          "#456b5a",
+          "#668c7a",
+          "#8cae9e",
+          "#b7d0c4",
+          "#e7f1ec"
+        ]
+      },
+      "road": {
+        "role": "tertiary",
+        "displayName": "Straßen-Orange",
+        "canonical": "oklch(68.3% 0.146 48)",
+        "tonalRamp": [
+          "#170601",
+          "#3f1801",
+          "#6b2d00",
+          "#9a4507",
+          "#c56327",
+          "#e48b5b",
+          "#fab896",
+          "#ffeadf"
+        ]
+      },
+      "contour": {
+        "role": "secondary",
+        "displayName": "Höhenlinie",
+        "canonical": "oklch(80.6% 0.030 131)",
+        "tonalRamp": [
+          "#0a0c09",
+          "#22271e",
+          "#3d4537",
+          "#5b6553",
+          "#7c8674",
+          "#9fa998",
+          "#c5ccbf",
+          "#edf0ea"
+        ]
+      },
+      "water": {
+        "role": "secondary",
+        "displayName": "Wasserblau",
+        "canonical": "oklch(76.6% 0.038 238)",
+        "tonalRamp": [
+          "#080c0f",
+          "#1a272f",
+          "#314552",
+          "#4d6575",
+          "#6e8697",
+          "#93a9b8",
+          "#bcccd7",
+          "#e9f0f4"
+        ]
+      },
+      "fog": {
+        "role": "neutral",
+        "displayName": "Nebel (Text auf Waldgrün)",
+        "canonical": "oklch(93.8% 0.011 129)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242622",
+          "#40433e",
+          "#5f635c",
+          "#80847d",
+          "#a3a6a0",
+          "#c8cac5",
+          "#eeefed"
+        ]
+      },
+      "fog-soft": {
+        "role": "neutral",
+        "displayName": "Weicher Nebel",
+        "canonical": "oklch(85.6% 0.017 145)",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#222622",
+          "#3d443d",
+          "#5b645b",
+          "#7c857c",
+          "#9fa89f",
+          "#c5cbc5",
+          "#edefed"
+        ]
+      },
+      "fog-muted": {
+        "role": "neutral",
+        "displayName": "Gedämpfter Nebel",
+        "canonical": "oklch(74.1% 0.025 157)",
+        "tonalRamp": [
+          "#090c0a",
+          "#1f2722",
+          "#39463e",
+          "#56665c",
+          "#77877d",
+          "#9ba9a0",
+          "#c2ccc5",
+          "#ebf0ed"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Feldlinie im Wald",
+        "canonical": "oklch(39.2% 0.026 158)",
+        "tonalRamp": [
+          "#090c0a",
+          "#1f2822",
+          "#38463d",
+          "#55665b",
+          "#76877c",
+          "#9aaa9f",
+          "#c1cdc5",
+          "#ebf0ed"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Fehlerrot",
+        "canonical": "oklch(46.7% 0.164 29)",
+        "tonalRamp": [
+          "#190403",
+          "#4b0503",
+          "#7c110c",
+          "#aa2e25",
+          "#d15446",
+          "#f17f71",
+          "#fdb4a9",
+          "#ffe9e5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Seitentitel, KI- und Abschlusstitel, Hero (dort min(--step-4, 10svh)). Obergrenze 4rem."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Abschnittstitel und Titel hervorgehobener Projekte."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Leistungs-, Schritt- und Bandnamen."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Unterzeilen unter Titeln in Weicher Tinte, max. 66ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Fließtext, max. 66ch; Hervorhebungen in 500."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta-Zeilen, Definitionsbegriffe, Footer-Überschriften, Formularlabels. Normale Schreibung, keine Sperrung."
+      }
+    },
+    "shadows": [
+      {
+        "name": "place-halo",
+        "value": "0 0 0 0.4rem rgba(224, 122, 63, 0.2)",
+        "purpose": "Kein Schatten: Hof der Ortsmarke. Das System hat keine Schatten."
+      },
+      {
+        "name": "field-focus-ring",
+        "value": "0 0 0 1px var(--accent)",
+        "purpose": "Zusätzlicher 1px-Ring bei Tastaturfokus im Formularfeld."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Standardkurve für Pille, Pfeil, Linien und Karte."
+      },
+      {
+        "name": "link-underline",
+        "value": "200ms ease",
+        "purpose": "Farbwechsel von Unterstreichung, Navigationslinks und Feldrändern."
+      },
+      {
+        "name": "pill-hover",
+        "value": "250ms var(--ease-out)",
+        "purpose": "Hintergrundwechsel der Aktionspille."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "300ms var(--ease-out), translateX(4px)",
+        "purpose": "Pfeil rückt beim Hover nach rechts."
+      },
+      {
+        "name": "joint-draw",
+        "value": "1.4s var(--ease-out), scaleX 0→1 von links",
+        "purpose": "Haarlinie zieht sich beim Eintritt in den Viewport; ohne JS oder bei reduzierter Bewegung sofort sichtbar."
+      },
+      {
+        "name": "map-draw",
+        "value": "1.6s var(--ease-out), Flüsse 0.2s, Wege 0.6s Verzögerung (stroke-dashoffset)",
+        "purpose": "Signatur: Wege und Flüsse zeichnen sich einmal nach."
+      },
+      {
+        "name": "map-arrive",
+        "value": "0.8s var(--ease-out) ab 1.6s, scale 0.6→1 und Einblenden",
+        "purpose": "Die Ortsmarke Herzogenrath erscheint zuletzt."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "nav",
+        "value": "52rem"
+      },
+      {
+        "name": "md",
+        "value": "60rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Aktionspille",
+      "kind": "button",
+      "refersTo": "action-pill",
+      "description": "Die einzige Hauptaktion: moosgrüne Pille mit Pfeil.",
+      "html": "<a href=\"#\" class=\"ds-action\">Erstgespräch vereinbaren <svg viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" aria-hidden=\"true\" class=\"ds-arrow\"><path d=\"M3 10h13M11 5l5 5-5 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-action { display: inline-flex; align-items: center; gap: 0.85rem; padding: 1rem 1.75rem; border-radius: 999px; background: #2e5e4e; color: #ffffff; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 1.125rem; font-weight: 500; text-decoration: none; transition: background-color 250ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-action .ds-arrow { width: 1em; height: 1em; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-action:hover { background: #3b7561; } .ds-action:hover .ds-arrow { transform: translateX(4px); } .ds-action:focus-visible { outline: 2px solid #2e5e4e; outline-offset: 4px; }"
+    },
+    {
+      "name": "Aktionspille auf Waldgrün",
+      "kind": "button",
+      "refersTo": "action-pill-dark",
+      "description": "Dieselbe Pille in dunklen Abschnitten (.theme-dark): Lichtung mit waldgrüner Schrift.",
+      "html": "<div class=\"ds-dark\"><a href=\"#\" class=\"ds-action-dark\">Erstgespräch vereinbaren <svg viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" aria-hidden=\"true\" class=\"ds-arrow\"><path d=\"M3 10h13M11 5l5 5-5 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg></a></div>",
+      "css": ".ds-dark { background: #1f2a24; padding: 2rem; } .ds-action-dark { display: inline-flex; align-items: center; gap: 0.85rem; padding: 1rem 1.75rem; border-radius: 999px; background: #8fc7ae; color: #1f2a24; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 1.125rem; font-weight: 500; text-decoration: none; transition: background-color 250ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-action-dark .ds-arrow { width: 1em; height: 1em; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-action-dark:hover { background: #b2dcc8; } .ds-action-dark:hover .ds-arrow { transform: translateX(4px); } .ds-action-dark:focus-visible { outline: 2px solid #8fc7ae; outline-offset: 4px; }"
+    },
+    {
+      "name": "Leiser Link",
+      "kind": "button",
+      "refersTo": "quiet-link",
+      "description": "Sekundäre Aktion neben der Pille: unterstrichener Text mit Pfeil.",
+      "html": "<a href=\"#\" class=\"ds-quiet\"><span>Leistungen ansehen</span><svg viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" aria-hidden=\"true\" class=\"ds-arrow\"><path d=\"M3 10h13M11 5l5 5-5 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-quiet { display: inline-flex; align-items: center; gap: 0.6rem; padding-block: 0.4rem; color: #1f2a24; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 1.125rem; font-weight: 500; text-decoration: underline; text-decoration-color: #c7cfbf; text-decoration-thickness: 1px; text-underline-offset: 0.25em; transition: text-decoration-color 200ms ease; } .ds-quiet .ds-arrow { width: 1em; height: 1em; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-quiet:hover { text-decoration-color: #1f2a24; } .ds-quiet:hover .ds-arrow { transform: translateX(4px); } .ds-quiet:focus-visible { outline: 2px solid #2e5e4e; outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "Formularfeld",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Feld auf Erhabenem Papier mit Label darüber; Fokus in Moosgrün.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field__label\">Name</span><input class=\"ds-field__input\" type=\"text\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.5rem; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-field__label { font-size: 0.9rem; font-weight: 500; color: #36443c; } .ds-field__input { width: 100%; padding: 0.85rem 1rem; border: 1px solid #c7cfbf; border-radius: 6px; background: #e3e7dc; color: #1f2a24; font: inherit; font-size: 1.125rem; transition: border-color 200ms ease; } .ds-field__input:hover { border-color: #4a5a50; } .ds-field__input:focus { outline: none; border-color: #2e5e4e; } .ds-field__input:focus-visible { box-shadow: 0 0 0 1px #2e5e4e; }"
+    },
+    {
+      "name": "Kopfnavigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Name links in 700, vier Links rechts; aktiv mit moosgrüner Unterstreichung, Haarlinie darunter.",
+      "html": "<header class=\"ds-nav\"><a href=\"#\" class=\"ds-nav__brand\">Pascal Chorus</a><nav><a href=\"#\" class=\"ds-nav__link is-active\">Leistungen</a><a href=\"#\" class=\"ds-nav__link\">Projekte</a><a href=\"#\" class=\"ds-nav__link\">Über mich</a><a href=\"#\" class=\"ds-nav__link\">Kontakt</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 5.5rem; padding-inline: 1.5rem; background: #eceee6; border-bottom: 1px solid #c7cfbf; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-nav nav { display: flex; gap: 2rem; } .ds-nav__brand { color: #1f2a24; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; } .ds-nav__link { padding-block: 0.5rem; color: #36443c; font-weight: 500; text-decoration: none; transition: color 200ms ease; } .ds-nav__link:hover, .ds-nav__link.is-active { color: #1f2a24; } .ds-nav__link.is-active { text-decoration: underline; text-decoration-color: #2e5e4e; text-underline-offset: 0.6em; } .ds-nav__link:focus-visible { outline: 2px solid #2e5e4e; outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "Hervorgehobene Fläche",
+      "kind": "card",
+      "refersTo": "feature-panel",
+      "description": "Die eine hervorgehobene Projektfläche: Erhabenes Papier, 1px Feldlinie, eckig, ohne Schatten.",
+      "html": "<article class=\"ds-panel\"><h3 class=\"ds-panel__title\">Dokumentenstrecke für ein Bankhaus</h3><p class=\"ds-panel__meta\"><span>Bankhaus</span><span>2021–2025</span></p><p class=\"ds-panel__text\">Automatisierte Verarbeitung von Kundendokumenten, vier Jahre produktiv im Einsatz.</p></article>",
+      "css": ".ds-panel { display: grid; gap: 1.5rem; padding: 3rem 2rem; background: #e3e7dc; border: 1px solid #c7cfbf; color: #1f2a24; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-panel__title { margin: 0; font-size: 2rem; font-weight: 700; line-height: 1.08; letter-spacing: -0.025em; } .ds-panel__meta { margin: 0; display: flex; gap: 2rem; color: #4a5a50; font-size: 0.9rem; font-weight: 500; } .ds-panel__text { margin: 0; color: #36443c; font-size: 1.25rem; line-height: 1.55; }"
+    },
+    {
+      "name": "Ortsmarke",
+      "kind": "custom",
+      "description": "Die Kartenmarke im Text: oranger Punkt mit Hof, Text in 500.",
+      "html": "<p class=\"ds-place\"><span class=\"ds-place__pin\"></span>Aus Herzogenrath, in der Region unterwegs</p>",
+      "css": ".ds-place { display: inline-flex; align-items: center; gap: 0.75rem; margin: 0; color: #1f2a24; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-weight: 500; } .ds-place__pin { flex: none; width: 0.85rem; height: 0.85rem; border-radius: 50%; background: #e07a3f; box-shadow: 0 0 0 0.4rem rgba(224, 122, 63, 0.2); }"
+    },
+    {
+      "name": "Ablaufroute",
+      "kind": "custom",
+      "refersTo": "route-station",
+      "description": "Stationen auf einer orangen Route, wie die Wege in der Karte.",
+      "html": "<ol class=\"ds-route\"><li><span class=\"ds-route__dot\">1</span><strong>Erstgespräch</strong></li><li><span class=\"ds-route__dot\">2</span><strong>Konzept</strong></li><li><span class=\"ds-route__dot\">3</span><strong>Umsetzung</strong></li><li><span class=\"ds-route__dot\">4</span><strong>Begleitung</strong></li></ol>",
+      "css": ".ds-route { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0; list-style: none; background: linear-gradient(#e07a3f, #e07a3f) 0 calc(1.25rem - 1.5px) / 100% 3px no-repeat; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; color: #1f2a24; } .ds-route li { display: grid; gap: 1rem; align-content: start; } .ds-route strong { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.025em; } .ds-route__dot { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 3px solid #e07a3f; border-radius: 50%; background: #eceee6; font-size: 0.9rem; font-weight: 500; }"
+    },
+    {
+      "name": "Leistungsband",
+      "kind": "nav",
+      "refersTo": "dark-band",
+      "description": "Waldgrünes Sprungband unter dem Hero mit drei Leistungen.",
+      "html": "<nav class=\"ds-band\"><a href=\"#\"><span class=\"ds-band__name\">Entwickeln</span><span class=\"ds-band__short\">Webapps · Automatisierung · KI-Funktionen</span></a><a href=\"#\"><span class=\"ds-band__name\">Beraten</span><span class=\"ds-band__short\">Architektur · Reviews · KI-Beratung</span></a><a href=\"#\"><span class=\"ds-band__name\">Begleiten</span><span class=\"ds-band__short\">Teams verstärken · auch remote</span></a></nav>",
+      "css": ".ds-band { display: grid; grid-template-columns: repeat(3, 1fr); background: #1f2a24; color: #e8ece4; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-band a { display: grid; gap: 0.2rem; padding: 1.5rem 2rem; color: inherit; text-decoration: none; } .ds-band a + a { border-left: 1px solid #3a4a40; } .ds-band__name { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; } .ds-band__short { color: #9fb0a5; font-size: 0.9rem; } .ds-band a:hover .ds-band__name { color: #b2dcc8; } .ds-band a:focus-visible { outline: 2px solid #8fc7ae; outline-offset: -4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Dreiländereck",
+    "overview": "Die Seite ist eine ruhige, schematische Karte der Euregio mit Herzogenrath als Ausgangspunkt. Helles Kartenpapier trägt den Inhalt, Waldgrün ist zugleich Tinte und Grund der dunklen Abschnitte, Höhenlinien und Wege sind das einzige Ornament. Alles ist flach gedruckt: keine Schatten, keine Verläufe als Effekt, keine Texturen außer Linien, die aus der Karte selbst stammen.\n\nHell und dunkel wechseln bewusst. Helle Papierabschnitte tragen Leistungen, Projekte, Ablauf und Porträt; waldgrüne Abschnitte (Leistungsband unter dem Hero, KI-Abschnitt, Abschluss, Footer) setzen ruhige Gewichte dazwischen. Die Dichte ist großzügig, aber nicht leer: zwölfspaltiges Denken in Verhältnissen wie 6/6, 5/7, 7/5, 4/4/4, dazwischen Haarlinien wie Höhenlinien.\n\nVerworfen ist der Vorgänger „Blaustein“ (dunkel, kühl, Messing, Hanken Grotesk) als zu düster, zu kühl, zu leer und unpersönlich, ebenso das austauschbare Freelancer-Template und der kühle Dark-Tech-Look. Die Überschriften bleiben auf Wunsch des Nutzers maßvoll; Display endet bei 4rem.",
+    "keyCharacteristics": [
+      "Kartenpapier als Grund, Waldgrün als Tinte und als Grund dunkler Abschnitte, Moosgrün für Aktionen.",
+      "Straßen-Orange ausschließlich für die Ortsmarke und für Wege.",
+      "Eine Schrift: Schibsted Grotesk in 400, 500 und 700, selbst gehostet.",
+      "Linien statt Schatten: Haarlinien, gestrichelte Grenzen, Höhenlinienfelder.",
+      "Grüne Pillen als einzige Aktionsform; alles andere ist eckig oder ein Kreis.",
+      "Eine Signaturbewegung: Wege und Flüsse zeichnen sich nach, die Ortsmarke erscheint zuletzt."
+    ],
+    "rules": [
+      {
+        "name": "Die Ortsmarken-Regel",
+        "body": "Straßen-Orange erscheint nur als Ortsmarke und als Weg (Karte, Ablaufroute). Wer Orange für einen Button, einen Link, eine Hervorhebung oder eine Fläche erwägt, nimmt Moosgrün.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Rollen-Regel",
+        "body": "Komponenten verwenden die semantischen Rollen (`--bg`, `--bg-raised`, `--text`, `--text-soft`, `--muted`, `--line`, `--accent`, `--accent-strong`, `--on-accent`), nie die Rohfarben. Nur so stimmt eine Komponente auch unter `.theme-dark`. Rohfarben gehören in die Karte und in die Ortsmarke.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Wasser-Regel",
+        "body": "Wasserblau gibt es nur auf der Karte.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Maß-Regel",
+        "body": "Überschriften bleiben maßvoll: Display endet bei `--step-4` (4rem). Größer wird nichts, auch nicht im Hero.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Versalien-Regel",
+        "body": "Keine gesperrten Versalien als Beschriftung. Einzige Ausnahme sind die Ländernamen der Karte (Belgien, Niederlande, Deutschland: 13px, 500, 0,18em, Versalien), weil Karten Länder so beschriften.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Gewichts-Regel",
+        "body": "Es gibt nur 400, 500 und 700. Ein Gewicht, das nicht geladen ist, wird nicht verwendet.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Porträt-Regel",
+        "body": "Das Porträt steht nicht im ersten Bildschirm. Auf der Startseite erscheint es erst im Über-mich-Teaser weiter unten; der erste Eindruck gehört der Region.",
+        "section": "layout"
+      },
+      {
+        "name": "Die Wechsel-Regel",
+        "body": "Hell und dunkel wechseln sich ab; kein Seitenverlauf ist durchgehend dunkel. Dunkle Abschnitte setzen `.theme-dark` und erben damit alle Rollen.",
+        "section": "layout"
+      },
+      {
+        "name": "Die Druck-Regel",
+        "body": "Flächen liegen flach auf dem Papier. Hervorhebung geschieht über Erhabenes Papier mit 1px Feldlinie, nie über Schatten oder Anheben beim Hover.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** setze Text und Flächen über die semantischen Rollen, damit `.theme-dark` sie umschaltet.",
+      "**Do** wechsle helle und waldgrüne Abschnitte ab; dunkle Abschnitte bekommen das Höhenlinienfeld.",
+      "**Do** trenne Inhalte mit 1px-Haarlinien in Feldlinie statt mit Karten oder Schatten.",
+      "**Do** führe jede Hauptaktion als moosgrüne Pille mit Pfeil, daneben höchstens einen leisen Link.",
+      "**Do** halte Fließtext bei höchstens 66ch und Überschriften mit `text-wrap: balance`.",
+      "**Do** gib jeder Bewegung einen Zustand ohne Bewegung: bei `prefers-reduced-motion` ist alles sofort vollständig."
+    ],
+    "donts": [
+      "**Don't** verwende Straßen-Orange für Text, Buttons, Links, Hervorhebungen oder Flächen; es gehört der Ortsmarke und den Wegen.",
+      "**Don't** setze Überschriften größer als `--step-4` (4rem).",
+      "**Don't** verwende gesperrte Versalien als Beschriftung oder Kicker über Überschriften; nur die Ländernamen der Karte stehen so.",
+      "**Don't** zeige das Porträt im ersten Bildschirm.",
+      "**Don't** baue Schatten, Glanz oder Anheben beim Hover ein.",
+      "**Don't** verwende Schriftgewichte außer 400, 500 und 700 oder eine zweite Schriftfamilie.",
+      "**Don't** färbe etwas außerhalb der Karte in Wasserblau.",
+      "**Don't** kehre zum dunklen, kühlen Blaustein-Look zurück (durchgehend dunkel, Messing, Hanken Grotesk)."
+    ]
+  }
+}

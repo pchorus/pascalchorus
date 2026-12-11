@@ -1,0 +1,293 @@
+/* Dreiländereck – Kartenpapier, Waldgrün, Höhenlinien; eine Ortsmarke in Straßen-Orange. */
+
+:root {
+  /* Dreiländereck – Kartenpapier, Waldgrün, eine Ortsmarke in Straßen-Orange. */
+  --paper: #eceee6;
+  --paper-raised: #e3e7dc;
+  --forest: #1f2a24;
+  --forest-raised: #27342d;
+  --moss: #2e5e4e;
+  --moss-bright: #3b7561;
+  --road: #e07a3f;
+  --contour: #b9c4b0;
+  --water: #9db7c9;
+
+  /* Semantische Rollen (hell); dunkle Abschnitte setzen .theme-dark */
+  --bg: var(--paper);
+  --bg-raised: var(--paper-raised);
+  --text: var(--forest);
+  --text-soft: #36443c;
+  --muted: #4a5a50;
+  --line: #c7cfbf;
+  --accent: var(--moss);
+  --accent-strong: var(--moss-bright);
+  --on-accent: #ffffff;
+
+  --font: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
+
+  --page-pad: clamp(1.25rem, 5vw, 5rem);
+  --page-max: 84rem;
+  --measure: 66ch;
+
+  --step--1: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+  --step-0: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --step-1: clamp(1.1875rem, 1.1rem + 0.4vw, 1.375rem);
+  --step-2: clamp(1.375rem, 1.25rem + 0.5vw, 1.75rem);
+  --step-3: clamp(1.75rem, 1.5rem + 1.1vw, 2.5rem);
+  --step-4: clamp(2.25rem, 1.7rem + 2.4vw, 4rem);
+
+  --space-xs: 0.5rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --space-xl: clamp(3rem, 2rem + 4vw, 5.5rem);
+  --space-2xl: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: light;
+}
+
+.theme-dark {
+  --bg: var(--forest);
+  --bg-raised: var(--forest-raised);
+  --text: #e8ece4;
+  --text-soft: #c9d3c9;
+  --muted: #9fb0a5;
+  --line: #3a4a40;
+  --accent: #8fc7ae;
+  --accent-strong: #b2dcc8;
+  --on-accent: var(--forest);
+
+  background: var(--bg);
+  color: var(--text);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  scrollbar-color: var(--line) var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--step-0);
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--moss);
+  color: var(--paper);
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h1 strong,
+h2 strong {
+  font-weight: inherit;
+  color: var(--accent);
+}
+
+p {
+  text-wrap: pretty;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  transition: text-decoration-color 200ms ease;
+}
+
+a:hover {
+  text-decoration-color: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Layout-Helfer ---------- */
+
+.container {
+  width: 100%;
+  max-width: calc(var(--page-max) + 2 * var(--page-pad));
+  margin-inline: auto;
+  padding-inline: var(--page-pad);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Kleine Beschriftung, normale Schreibweise */
+.caps {
+  font-size: var(--step--1);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+/* Linie: eine Haarlinie wie eine Höhenlinie; zieht sich beim Eintritt */
+.joint {
+  border: 0;
+  height: 1px;
+  margin: 0;
+  background: var(--line);
+  transform-origin: left center;
+}
+
+.joint.is-pending {
+  transform: scaleX(0);
+}
+
+.joint.is-drawn {
+  transform: scaleX(1);
+  transition: transform 1.4s var(--ease-out);
+}
+
+/* ---------- Abschnitte ---------- */
+
+.section {
+  padding-block: var(--space-2xl);
+}
+
+.section-head {
+  display: grid;
+  gap: var(--space-m);
+  margin-bottom: var(--space-xl);
+  max-width: 48rem;
+}
+
+.section-title {
+  font-size: var(--step-3);
+}
+
+.lead {
+  font-size: var(--step-1);
+  line-height: 1.55;
+  color: var(--text-soft);
+  max-width: var(--measure);
+}
+
+.prose {
+  max-width: var(--measure);
+  color: var(--text-soft);
+}
+
+.prose > * + * {
+  margin-top: 1.1em;
+}
+
+.prose h2 {
+  margin-top: 2.2em;
+  font-size: var(--step-2);
+  color: var(--text);
+}
+
+.prose h3 {
+  margin-top: 1.8em;
+  font-size: var(--step-1);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.prose ul {
+  padding-left: 1.2em;
+}
+
+.prose li + li {
+  margin-top: 0.4em;
+}
+
+.prose li::marker {
+  color: var(--muted);
+}
+
+.prose strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* Seitenkopf der Unterseiten */
+.page-head {
+  padding-top: clamp(3rem, 2rem + 6vw, 8rem);
+  padding-bottom: var(--space-xl);
+  display: grid;
+  gap: var(--space-l);
+}
+
+.page-title {
+  font-size: var(--step-4);
+}

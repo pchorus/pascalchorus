@@ -1,22 +1,32 @@
 {
   "name": "pascalchorus",
   "private": true,
+  "type": "module",
   "scripts": {
-    "build": "gridsome build",
-    "develop": "gridsome develop",
-    "explore": "gridsome explore",
-    "prettier": "prettier --write \"./src/**/*.{js,json,ts,vue}\" \"./*.{js,json,ts,vue}\"",
-    "prettier-check": "prettier --check \"./src/**/*.{js,json,ts,vue}\" \"./*.{js,json,ts,vue}\""
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "@sentry/browser": "^6.19.7",
-    "@sentry/integrations": "^6.19.7",
-    "gridsome": "^0.7.23"
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@nuxtjs/sitemap": "^9.3.0",
+    "nuxt": "^4.7.1"
   },
   "devDependencies": {
-    "@gridsome/plugin-sitemap": "^0.4.0",
-    "prettier": "^2.6.2",
-    "sass": "^1.51.0",
-    "sass-loader": "^10.2.1"
+    "@nuxt/test-utils": "^4.4.0",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   }
 }

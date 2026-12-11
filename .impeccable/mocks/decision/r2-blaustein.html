@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Blaustein</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--stone:#1E2226;--stone2:#2A2F34;--chalk:#E7E4DD;--grey:#9AA1A6;--brass:#C9A46B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;color:var(--chalk);font-family:"Hanken Grotesk",system-ui,sans-serif;
+background:var(--stone) radial-gradient(rgba(255,255,255,.018) 1px,transparent 1px) 0 0/3px 3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:36px 96px;border-bottom:1px solid #353B41}
+.brand{font-weight:500;font-size:20px;letter-spacing:.28em;text-transform:uppercase}
+nav{display:flex;gap:44px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey)}
+main{display:grid;grid-template-columns:7fr 1px 4fr;gap:72px;padding:110px 96px 0}
+.label{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--grey);margin-bottom:36px}
+h1{font-weight:300;font-size:96px;line-height:1.02;letter-spacing:-.02em}
+h1 b{font-weight:500}
+.sub{font-size:22px;line-height:1.5;color:#C4C2BC;max-width:34ch;margin:40px 0 52px}
+.cta{display:inline-flex;gap:18px;align-items:center;border:1px solid var(--brass);color:var(--brass);padding:20px 34px;font-size:22px;letter-spacing:.06em}
+.joint{background:#3A4046}
+aside{display:flex;flex-direction:column;gap:56px;padding-top:68px}
+.fig b{display:block;font-weight:300;font-size:64px;line-height:1}
+.fig span{display:block;margin-top:10px;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
+.services{position:absolute;left:96px;right:96px;bottom:0;height:96px;border-top:1px solid #353B41;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;background:var(--stone2)}
+.services div{padding-left:32px;font-size:24px;letter-spacing:.24em;text-transform:uppercase;border-left:1px solid #3A4046}
+.services div:first-child{border-left:0;padding-left:0}
+</style></head><body>
+<header><div class="brand">Pascal Chorus</div><nav><span>Leistungen</span><span>Projekte</span><span>Über mich</span><span>Kontakt</span></nav></header>
+<main>
+<section><p class="label">Software-Entwicklung · Region Aachen</p>
+<h1>Software, auf die Ihr Betrieb <b>bauen kann.</b></h1>
+<p class="sub">Individuelle Webanwendungen, Automatisierung und pragmatische KI für den Mittelstand – persönlich, vor Ort.</p>
+<span class="cta">Erstgespräch vereinbaren →</span></section>
+<div class="joint"></div>
+<aside><div class="fig"><b>20</b><span>Jahre Software-Praxis</span></div>
+<div class="fig"><b>M.Sc.</b><span>Artificial Intelligence</span></div>
+<div class="fig"><b>4 Jahre</b><span>Bankanwendung im Betrieb</span></div></aside>
+</main>
+<div class="services"><div>Entwickeln</div><div>Beraten</div><div>Begleiten</div></div>
+</body></html>
