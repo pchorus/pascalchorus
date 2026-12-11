@@ -35,7 +35,8 @@ usePageSeo('privacyPage.meta.title');
         Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in einer sicheren und
         zuverlässigen Bereitstellung der Webseite. Da Netlify Daten auch in den USA verarbeiten kann, stützt sich die
         Übermittlung auf die Standardvertragsklauseln der EU-Kommission beziehungsweise, soweit vorhanden, auf eine
-        Zertifizierung nach dem EU-US Data Privacy Framework. Mit Netlify besteht ein Vertrag zur Auftragsverarbeitung.
+        Zertifizierung nach dem EU-US Data Privacy Framework. Netlify verarbeitet die Daten in meinem Auftrag; Grundlage
+        ist der Auftragsverarbeitungsvertrag (Data Processing Addendum) von Netlify gemäß Art. 28 DSGVO.
       </p>
 
       <h2>Kontaktformular und Kontakt per E-Mail</h2>
@@ -43,6 +44,13 @@ usePageSeo('privacyPage.meta.title');
         Wenn Sie mir über das Kontaktformular schreiben, werden Ihr Name, gegebenenfalls Ihr Unternehmen, Ihre
         E-Mail-Adresse und Ihre Nachricht über den Formulardienst von Netlify übermittelt und gespeichert, damit ich
         Ihre Anfrage bearbeiten kann. Gleiches gilt für Angaben, die Sie mir per E-Mail oder Telefon mitteilen.
+      </p>
+      <p>
+        Zum Schutz vor Spam prüft Netlify eingehende Formularnachrichten mit dem Dienst Akismet der Automattic Inc., 60
+        29th Street #343, San Francisco, CA 94110, USA. Dabei werden der Inhalt Ihrer Nachricht sowie technische Angaben
+        wie Ihre IP-Adresse und Browserkennung an Akismet übermittelt und auch in den USA verarbeitet. Rechtsgrundlage
+        ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt darin, Spam auszufiltern. Für die Übermittlung
+        in die USA gilt das oben zu Netlify Gesagte entsprechend.
       </p>
       <p>
         Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage auf einen Vertrag zielt, im Übrigen Art. 6

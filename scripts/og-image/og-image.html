@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: 'SG';
+        src: url('fonts/schibsted-grotesk-a.woff2') format('woff2');
+        font-weight: 400 900;
+      }
+      @font-face {
+        font-family: 'SG';
+        src: url('fonts/schibsted-grotesk-b.woff2') format('woff2');
+        font-weight: 400 900;
+      }
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+      body {
+        font-family: 'SG', sans-serif;
+        background: #eceee6;
+        color: #1f2a24;
+        display: grid;
+        grid-template-columns: 1fr 420px;
+        position: relative;
+      }
+      svg.contours {
+        position: absolute;
+        inset: 0;
+        width: 780px;
+        height: 630px;
+      }
+      svg.contours path {
+        fill: none;
+        stroke: #b9c4b0;
+        stroke-width: 1.4;
+      }
+      .text {
+        position: relative;
+        padding: 72px 64px 64px 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .brand {
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #2e5e4e;
+      }
+      h1 {
+        margin-top: auto;
+        font-size: 66px;
+        line-height: 1.04;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+        max-width: 13ch;
+      }
+      h1 strong {
+        font-weight: 700;
+      }
+      .place {
+        margin-top: 40px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 24px;
+        font-weight: 500;
+        color: #36443c;
+      }
+      .pin {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #e07a3f;
+        box-shadow: 0 0 0 7px rgba(224, 122, 63, 0.2);
+        flex: none;
+      }
+      .photo {
+        background: url('../../public/images/portrait-1280.jpg') center 22% / cover no-repeat;
+      }
+      .rule {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 10px;
+        background: #1f2a24;
+      }
+    </style>
+  </head>
+  <body>
+    <svg class="contours" viewBox="0 0 780 630" aria-hidden="true">
+      <path d="M-20 560 C120 500 240 540 360 480 S600 420 800 470" />
+      <path d="M-20 600 C140 560 260 590 380 540 S620 490 800 530" />
+      <path d="M-20 520 C100 450 230 480 340 420 S580 350 800 400" />
+      <path d="M300 -20 C360 40 480 30 560 90 S700 160 800 140" />
+      <path d="M380 -20 C430 20 520 10 600 50 S720 100 800 90" />
+    </svg>
+    <div class="text">
+      <p class="brand">Pascal Chorus</p>
+      <h1>Software aus der Region – <strong>für Ihren Betrieb.</strong></h1>
+      <p class="place"><span class="pin"></span>Herzogenrath · Region Aachen</p>
+    </div>
+    <div class="photo" role="img" aria-label="Porträt Pascal Chorus"></div>
+    <div class="rule"></div>
+  </body>
+</html>
