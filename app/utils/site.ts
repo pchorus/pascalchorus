@@ -1,3 +1,6 @@
+/** Öffentliche Adresse der Seite, Grundlage für Canonical-, Open-Graph- und Bild-URLs. */
+export const siteUrl = 'https://pascalchorus.de';
+
 export const contact = {
   name: 'Pascal Chorus',
   email: 'hey@pascalchorus.de',

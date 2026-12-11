@@ -352,4 +352,20 @@ export default {
     meta: { title: 'Datenschutz – Pascal Chorus' },
     title: 'Datenschutzerklärung',
   },
+  errorPage: {
+    notFound: {
+      meta: { title: 'Seite nicht gefunden – Pascal Chorus' },
+      code: 'Fehler 404',
+      title: 'Diese Seite gibt es nicht.',
+      text: 'Vielleicht hat sich die Adresse geändert oder es ist ein Tippfehler darin. Von der Startseite aus finden Sie alles Wichtige.',
+    },
+    generic: {
+      meta: { title: 'Fehler – Pascal Chorus' },
+      code: 'Fehler {code}',
+      title: 'Da ist etwas schiefgelaufen.',
+      text: 'Bitte versuchen Sie es in einem Moment noch einmal. Wenn das Problem bleibt, erreichen Sie mich direkt per E-Mail oder Telefon.',
+    },
+    home: 'Zur Startseite',
+    contact: 'Kontakt aufnehmen',
+  },
 };
