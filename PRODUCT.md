@@ -26,7 +26,7 @@ Ein erfahrener Entwickler (rund 20 Jahre, M.Sc. Artificial Intelligence, Univers
 Leistungen in drei Bereichen, KI als Querschnittsthema:
 
 - Entwickeln: Webseiten und Webapps, Prozessoptimierung und Automatisierung, KI-Funktionen in Software
-- Beraten: Architektur und Technologiewahl, Code- und Projekt-Reviews, KI-Beratung (Nutzen, Kosten, DSGVO, EU AI Act)
+- Beraten: Architektur und Technologiewahl, Code- und Projekt-Reviews, KI-Beratung (Nutzen, Kosten, Modellwahl, sorgsamer Umgang mit Daten)
 - Begleiten: Teamverstärkung, Frontend-Lead auf Zeit, Einführung KI-gestützter Entwicklung
 
 Technologieschwerpunkte: Angular, Vue/Nuxt, Python/Django, PostgreSQL. Ablauf: Analyse → Vorschlag → Umsetzung → Betrieb.
@@ -35,9 +35,10 @@ Technologieschwerpunkte: Angular, Vue/Nuxt, Python/Django, PostgreSQL. Ablauf: A
 
 - Nuxt 4, statisch generiert, SEO-optimiert, Deutsch zuerst, Englisch später (i18n vorbereitet). Hosting Netlify, Kontaktformular über Netlify Forms.
 - Ansprache „Sie“.
-- Adresse nur im Impressum; Telefon (+49 2407 5569408) und E-Mail auch auf der Kontaktseite.
+- Adresse nur im Impressum; Telefon (+49 2407 5569408) und E-Mail auf der Kontaktseite und in der Fußzeile jeder Seite.
 - Die hauptberufliche Anstellung (Team Lead Frontend) erscheint nur im Werdegang, nicht prominent.
 - Keine Desktop-Anwendungen mehr im Angebot.
+- Keine Rechtsberatung: Datenschutz nur als technische Sorgfalt formulieren, keine Aussagen zu DSGVO-Konformität oder EU AI Act.
 
 ## Brand Commitments
 

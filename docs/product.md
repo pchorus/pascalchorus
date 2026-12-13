@@ -51,7 +51,8 @@ Aktuell ist dort bereits eine Webseite deployed. Diese kann inhaltliche Anhaltsp
 Drei Leistungen, KI zieht sich als Querschnittsthema durch alle drei (keine eigene vierte Leistung „KI“):
 
 - **Entwickeln**: Webseiten & Webapps, Prozessoptimierung & -automatisierung, KI-Funktionen in Software (z. B. Dokumente auslesen und klassifizieren, Assistenten auf Firmenwissen, automatisierte Abläufe)
-- **Beraten**: Architektur & Technologiewahl, Code- & Projekt-Reviews, KI-Beratung (Wo lohnt sich KI? Datenschutz/DSGVO, Kosten, Modellwahl, EU AI Act)
+- **Beraten**: Architektur & Technologiewahl, Code- & Projekt-Reviews, KI-Beratung (Wo lohnt sich KI? Kosten, Modellwahl, sorgsamer Umgang mit Daten)
+- Keine Rechtsberatung: Datenschutz erscheint nur als technische Sorgfalt im Umgang mit Daten. DSGVO-Konformität und EU AI Act werden nicht als Leistung angeboten oder bewertet (Entscheidung 13.12.2026).
 - **Begleiten**: Verstärkung bestehender Teams, Frontend-Lead / Interim, Einführung KI-gestützter Entwicklung im Team
 - KI-gestützte Entwicklung erscheint zusätzlich unter „Arbeitsweise“: KI beschleunigt, Erfahrung, Tests und Reviews sichern die Qualität.
 - Desktop-Anwendungen werden nicht mehr angeboten.
@@ -78,7 +79,7 @@ Drei Leistungen, KI zieht sich als Querschnittsthema durch alle drei (keine eige
 
 ### Kontakt & Medien
 
-- Adresse nur im Impressum; E-Mail (hey@pascalchorus.de) und Telefon auch auf der Kontaktseite.
+- Adresse nur im Impressum; E-Mail (hey@pascalchorus.de) und Telefon auf der Kontaktseite und in der Fußzeile jeder Seite (Entscheidung 11.12.2026).
 - Portrait aus dem bestehenden Fotoshooting, Original in voller Auflösung wird bereitgestellt.
 
 ### Hosting
