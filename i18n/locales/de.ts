@@ -78,7 +78,7 @@ export default {
         },
         {
           title: 'In Ihrer Entscheidung',
-          text: 'Nutzen, Kosten, Datenschutz und Modellwahl nüchtern bewerten, bevor Geld fließt. Inklusive der Frage, was der EU AI Act für Sie bedeutet.',
+          text: 'Gemeinsam schauen wir, ob sich KI für Sie lohnt: was sie bringt, was sie kostet, welches Modell zu Ihnen passt und wie Ihre Daten dabei gut aufgehoben bleiben – bevor Sie Geld investieren.',
         },
         {
           title: 'In meiner Arbeit',
@@ -183,14 +183,14 @@ export default {
         'Software entwickeln, beraten, begleiten: Webanwendungen, Prozessautomatisierung, KI-Funktionen, Architektur- und KI-Beratung sowie Verstärkung für Entwicklungsteams.',
     },
     title: 'Leistungen',
-    lead: 'Ob neue Webanwendung, automatisierter Ablauf oder Verstärkung für Ihr Team: Sie bekommen einen festen Ansprechpartner, der zuhört, Klartext redet und Software baut, die lange hält.',
+    lead: 'Ob neue Webanwendung, automatisierter Ablauf oder Unterstützung für Ihr Team: Sie haben einen Ansprechpartner, der zuhört, offen berät und Software mit Sorgfalt baut, damit sie Ihnen lange gute Dienste leistet.',
     develop: {
       intro:
         'Ich entwickle Software, die auf Ihre Abläufe zugeschnitten ist – statt Ihre Abläufe an Standardsoftware anzupassen.',
       blocks: [
         {
           title: 'Webseiten und Webanwendungen',
-          text: 'Vom schnellen, gut auffindbaren Internetauftritt bis zur Webanwendung mit Benutzerkonten, Datenbank und Schnittstellen zu Ihren bestehenden Systemen. Barrierearm, auf Smartphone und Desktop zu Hause und für Suchmaschinen optimiert.',
+          text: 'Vom schnellen, gut auffindbaren Internetauftritt bis zur Webanwendung mit Benutzerkonten, Datenbank und Schnittstellen zu Ihren bestehenden Systemen. Barrierearm, auf Smartphone und Desktop und für Suchmaschinen optimiert.',
         },
         {
           title: 'Prozessoptimierung und Automatisierung',
@@ -216,7 +216,7 @@ export default {
         },
         {
           title: 'KI-Beratung',
-          text: 'Wo lohnt sich KI in Ihrem Unternehmen wirklich? Ich bewerte Anwendungsfälle nüchtern, vergleiche Modelle und Anbieter, kläre Fragen zu Datenschutz, DSGVO und EU AI Act und rechne mit Ihnen durch, was es kostet.',
+          text: 'Wo lohnt sich KI in Ihrem Unternehmen wirklich? Ich bewerte Anwendungsfälle, vergleiche Modelle und Anbieter, achte darauf, dass Ihre Daten gut geschützt bleiben, und rechne mit Ihnen durch, was es kostet.',
         },
       ],
     },
@@ -248,7 +248,7 @@ export default {
       title: 'Technologien',
       lead: 'Meine Schwerpunkte – für andere Technologien sprechen Sie mich gern an.',
       groups: [
-        { name: 'Frontend', items: 'TypeScript, Angular, Vue, Nuxt, RxJS, HTML, CSS' },
+        { name: 'Frontend', items: 'TypeScript, Angular, Vue, Nuxt, HTML, CSS' },
         { name: 'Backend', items: 'Python, Django, PostgreSQL, Node.js' },
         { name: 'KI', items: 'Integration von Sprachmodellen, Dokumentenverarbeitung, KI-gestützte Entwicklung' },
         { name: 'Betrieb', items: 'Amazon Web Services, Netlify, GitHub Actions' },
@@ -275,7 +275,7 @@ export default {
     title: 'Über mich',
     paragraphs: [
       'Ich bin Pascal Chorus, lebe in Herzogenrath in der StädteRegion Aachen und entwickle seit rund 20 Jahren Software.',
-      'Angefangen habe ich 2005 bei der INFORM GmbH in Aachen, wo ich über Jahre Unternehmenssoftware für Windows in C++ geschrieben habe. Parallel habe ich Scientific Programming an der FH Aachen und anschließend Artificial Intelligence an der Universität Maastricht studiert.',
+      'Angefangen habe ich 2005 bei der INFORM GmbH in Aachen, wo ich über Jahre Unternehmenssoftware für Windows in C++ geschrieben habe. Ich habe Scientific Programming an der FH Aachen und anschließend Artificial Intelligence an der Universität Maastricht studiert.',
       'Seit über zehn Jahren liegt mein Fokus auf der Web-Entwicklung: zunächst als Fullstack-Entwickler, seit 2017 mit Schwerpunkt auf Frontend-Architektur mit Angular, ergänzt um Backend-Entwicklung mit Python, Django und PostgreSQL. Als Team Lead verantworte ich heute das Frontend eines Fintech-Unternehmens in Köln.',
       'Neben meiner Festanstellung entwickle ich Software für eigene Kunden und eigene Produkte – von der Webseite für den Betrieb vor Ort bis zur Bankanwendung, die vier Jahre produktiv im Einsatz war. Und weil sich die Werkzeuge gerade so schnell verändern wie lange nicht, beschäftige ich mich intensiv damit, wie KI Software und Softwareentwicklung besser macht.',
     ],
@@ -283,7 +283,7 @@ export default {
     skills: {
       title: 'Kenntnisse',
       groups: [
-        { name: 'Frontend', items: 'TypeScript, JavaScript, Angular, Vue, Nuxt, RxJS, HTML, CSS, SCSS' },
+        { name: 'Frontend', items: 'TypeScript, JavaScript, Angular, Vue, Nuxt, HTML, CSS' },
         { name: 'Backend', items: 'Python, Django, PostgreSQL, Node.js, Java' },
         {
           name: 'KI',
