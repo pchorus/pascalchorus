@@ -85,3 +85,4 @@ Drei Leistungen, KI zieht sich als Querschnittsthema durch alle drei (keine eige
 ### Hosting
 
 - Bleibt auf Netlify (Kontaktformular über Netlify Forms, DNS und Mail-Einträge liegen dort).
+- Besucherstatistik mit Plausible Analytics (Plausible Cloud, EU), ohne Cookies. Skript und Ereignisse laufen über Netlify-Weiterleitungen auf pascalchorus.de (`/p/script.js`, `/p/api/event`), nur im Produktions-Build. Ziele: Kontaktformular gesendet (Seitenaufruf `/nachricht-gesendet`), „E-Mail Klick“, „Telefon Klick“, externe Links. Widerspruch per Schalter in der Datenschutzerklärung (Entscheidung 13.12.2026).

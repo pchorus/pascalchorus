@@ -11,8 +11,9 @@ usePageSeo('privacyPage.meta.title');
     </header>
     <div class="prose legal">
       <p>
-        Der Schutz Ihrer Daten ist mir wichtig. Diese Webseite kommt ohne Cookies, ohne Tracking und ohne
-        Analyse-Werkzeuge aus. Im Folgenden erfahren Sie, welche Daten trotzdem anfallen und was mit ihnen geschieht.
+        Der Schutz Ihrer Daten ist mir wichtig. Diese Webseite kommt ohne Cookies aus und nutzt nur eine datensparsame
+        Besucherstatistik, die Sie nicht persönlich erkennt. Im Folgenden erfahren Sie, welche Daten anfallen und was
+        mit ihnen geschieht.
       </p>
 
       <h2>Verantwortlicher</h2>
@@ -58,11 +59,40 @@ usePageSeo('privacyPage.meta.title');
         gesetzlichen Aufbewahrungspflichten entgegenstehen.
       </p>
 
-      <h2>Keine Cookies, kein Tracking</h2>
+      <h2>Besucherstatistik mit Plausible Analytics</h2>
       <p>
-        Diese Webseite setzt keine Cookies und verwendet keine Analyse- oder Marketing-Dienste. Schriftarten werden
-        direkt von diesem Server geladen; es findet keine Verbindung zu Servern von Google oder anderen Schriftanbietern
-        statt.
+        Um zu verstehen, welche Inhalte gelesen werden und wie Besucher auf diese Webseite finden, nutze ich Plausible
+        Analytics der Plausible Insights OÜ, Västriku tn 2, 50403 Tartu, Estland. Plausible setzt keine Cookies und legt
+        keine Informationen auf Ihrem Gerät ab, um Sie wiederzuerkennen.
+      </p>
+      <p>
+        Erfasst werden die aufgerufene Seite, die verweisende Webseite, Browser, Betriebssystem und Gerätetyp, das Land
+        beziehungsweise die Region sowie Lesetiefe und Verweildauer. Außerdem zähle ich, wie oft das Kontaktformular
+        abgeschickt wird, wie oft E-Mail-Adresse und Telefonnummer angeklickt werden und welche Links zu anderen
+        Webseiten genutzt werden. Ihre IP-Adresse und die vollständige Browserkennung werden nicht gespeichert. Sie
+        fließen nur in eine verschlüsselte Kennung (Hashwert) ein, deren Grundlage täglich gelöscht und erneuert wird.
+        Dadurch lassen sich Besuche weder über mehrere Tage noch über verschiedene Webseiten hinweg einer Person
+        zuordnen.
+      </p>
+      <p>
+        Die Anfragen an Plausible laufen über die Adresse dieser Webseite und werden von Netlify an Plausible
+        weitergeleitet. Plausible speichert die Daten ausschließlich in der Europäischen Union, auf Servern der Hetzner
+        Online GmbH in Deutschland und der UpCloud Ltd in Finnland. Plausible verarbeitet die Daten in meinem Auftrag
+        auf Grundlage eines Auftragsverarbeitungsvertrags gemäß Art. 28 DSGVO.
+      </p>
+      <p>
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt darin, mein Angebot anhand
+        zusammengefasster Nutzungszahlen zu verbessern. Sie können der Erfassung jederzeit widersprechen: Mit dem
+        folgenden Schalter schließen Sie Ihren Browser von der Erfassung aus. Die Einstellung wird nur in Ihrem Browser
+        gespeichert und gilt, bis Sie sie zurücknehmen oder Ihre Browserdaten löschen. Auch ein Inhalts- oder
+        Werbeblocker verhindert die Erfassung.
+      </p>
+      <AnalyticsOptOut />
+
+      <h2>Keine Cookies, keine Werbung</h2>
+      <p>
+        Diese Webseite setzt keine Cookies und verwendet keine Marketing- oder Werbedienste. Schriftarten werden direkt
+        von diesem Server geladen; es findet keine Verbindung zu Servern von Google oder anderen Schriftanbietern statt.
       </p>
 
       <h2>Links zu sozialen Netzwerken</h2>

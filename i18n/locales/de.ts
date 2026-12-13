@@ -351,6 +351,12 @@ export default {
   privacyPage: {
     meta: { title: 'Datenschutz – Pascal Chorus' },
     title: 'Datenschutzerklärung',
+    optOut: {
+      included: 'Ihre Besuche werden in diesem Browser anonym in der Statistik gezählt.',
+      excluded: 'Ihre Besuche werden in diesem Browser nicht erfasst.',
+      exclude: 'Nicht mehr erfassen',
+      allow: 'Erfassung wieder zulassen',
+    },
   },
   errorPage: {
     notFound: {
