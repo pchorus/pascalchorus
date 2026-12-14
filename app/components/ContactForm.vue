@@ -45,7 +45,7 @@ defineExpose({ validate, errors, values });
     class="form"
     name="kontakt"
     method="POST"
-    :action="localePath('/nachricht-gesendet')"
+    :action="`${localePath('/nachricht-gesendet')}/`"
     data-netlify="true"
     netlify-honeypot="bot-field"
     novalidate

@@ -17,6 +17,13 @@ export default defineNuxtConfig({
   site: {
     url: 'https://pascalchorus.de',
     name: 'Pascal Chorus – Software-Entwicklung',
+    // Netlify liefert Unterseiten unter /seite/ aus und leitet /seite per 301 dorthin um.
+    // Sitemap, Canonical-Links und interne Links nutzen deshalb durchgehend den Schrägstrich.
+    trailingSlash: true,
+  },
+
+  experimental: {
+    defaults: { nuxtLink: { trailingSlash: 'append' } },
   },
 
   app: {

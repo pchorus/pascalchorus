@@ -7,7 +7,7 @@ describe('ContactForm', () => {
     const wrapper = await mountSuspended(ContactForm);
     const form = wrapper.get('form');
     expect(form.attributes('data-netlify')).toBe('true');
-    expect(form.attributes('action')).toBe('/nachricht-gesendet');
+    expect(form.attributes('action')).toBe('/nachricht-gesendet/');
     expect(wrapper.get('input[name="form-name"]').attributes('value')).toBe('kontakt');
     expect(wrapper.find('input[name="bot-field"]').exists()).toBe(true);
   });

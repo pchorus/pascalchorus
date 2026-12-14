@@ -14,7 +14,7 @@ describe('ServiceOverview', () => {
   it('verlinkt jede Leistung auf ihren Abschnitt der Leistungsseite', async () => {
     const wrapper = await mountSuspended(ServiceOverview);
     const hrefs = wrapper.findAll('a').map((link) => link.attributes('href'));
-    expect(hrefs).toEqual(['/leistungen#entwickeln', '/leistungen#beraten', '/leistungen#begleiten']);
+    expect(hrefs).toEqual(['/leistungen/#entwickeln', '/leistungen/#beraten', '/leistungen/#begleiten']);
   });
 
   it('löst Listen aus den Übersetzungen als Text auf', async () => {

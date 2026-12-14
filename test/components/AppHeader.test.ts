@@ -6,7 +6,7 @@ describe('AppHeader', () => {
   it('enthält alle Hauptseiten', async () => {
     const wrapper = await mountSuspended(AppHeader);
     const hrefs = wrapper.findAll('nav a').map((link) => link.attributes('href'));
-    expect(hrefs).toEqual(['/leistungen', '/projekte', '/ueber-mich', '/kontakt']);
+    expect(hrefs).toEqual(['/leistungen/', '/projekte/', '/ueber-mich/', '/kontakt/']);
   });
 
   it('öffnet und schließt das mobile Menü', async () => {

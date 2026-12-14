@@ -5,10 +5,9 @@ const ogImage = {
   alt: 'Pascal Chorus – Software aus der Region, für Ihren Betrieb. Herzogenrath, Region Aachen.',
 };
 
-/** Absolute URL ohne abschließenden Schrägstrich (außer für die Startseite), passend zur Sitemap. */
-function absoluteUrl(path: string): string {
-  const normalized = path.length > 1 ? path.replace(/\/+$/, '') : path;
-  return `${siteUrl}${normalized}`;
+/** Absolute URL einer Seite, immer mit abschließendem Schrägstrich wie bei Netlify und in der Sitemap. */
+export function pageUrl(path: string): string {
+  return `${siteUrl}${path.endsWith('/') ? path : `${path}/`}`;
 }
 
 /**
@@ -20,7 +19,7 @@ export function usePageSeo(titleKey: string, descriptionKey?: string) {
   const route = useRoute();
   const title = t(titleKey);
   const description = descriptionKey ? t(descriptionKey) : undefined;
-  const canonical = computed(() => absoluteUrl(route.path));
+  const canonical = computed(() => pageUrl(route.path));
 
   useHead({
     link: [{ rel: 'canonical', href: canonical }],
@@ -34,7 +33,7 @@ export function usePageSeo(titleKey: string, descriptionKey?: string) {
     ogUrl: canonical,
     ogType: 'website',
     ogLocale: 'de_DE',
-    ogImage: absoluteUrl(ogImage.path),
+    ogImage: `${siteUrl}${ogImage.path}`,
     ogImageWidth: ogImage.width,
     ogImageHeight: ogImage.height,
     ogImageType: 'image/jpeg',
