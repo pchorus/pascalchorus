@@ -1,9 +1,19 @@
-.idea
-*.log
-.cache
-.DS_Store
-src/.temp
 node_modules
+.nuxt
+.output
+.data
+.netlify
 dist
 .env
 .env.*
+!.env.example
+.DS_Store
+.idea
+logs
+*.log
+# Originalfotos (groß); ausgelieferte Varianten liegen in public/images
+/portrait.jpg
+/profil.jpg
+# impeccable: lokale Konfiguration und Review-Captures
+.impeccable/config.local.json
+.impeccable/review

@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Gerätefront</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--a:#18191B;--b:#232427;--fg:#E9E9E6;--mut:#8C8D8F;--sig:#E8752A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:var(--a);color:var(--fg);font-family:Geist,system-ui,sans-serif}
+header{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:32px 80px;align-items:center}
+.brand{grid-column:1/4;font-weight:600;font-size:20px}
+nav{grid-column:6/13;display:flex;justify-content:flex-end;gap:40px;font-size:15px;color:var(--mut)}
+main{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:100px 80px 0}
+h1{grid-column:1/10;font-weight:500;font-size:104px;line-height:.98;letter-spacing:-.035em}
+.sub{grid-column:1/6;font-size:22px;line-height:1.5;color:#B9B9B5;margin-top:36px}
+.act{grid-column:8/13;align-self:end;display:flex;align-items:center;gap:16px;font-size:22px;font-weight:500;justify-content:flex-end}
+.act i{width:22px;height:22px;border-radius:50%;background:var(--sig);display:inline-block}
+.zones{position:absolute;left:80px;right:80px;bottom:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.zone{background:var(--b);border-radius:6px;padding:26px 28px;height:170px;display:flex;flex-direction:column;justify-content:space-between}
+.zone small{font-family:"Geist Mono";font-size:13px;color:var(--mut);letter-spacing:.06em}
+.zone b{font-weight:500;font-size:32px}
+.zone span{font-size:15px;color:var(--mut)}
+</style></head><body>
+<header><div class="brand">Pascal Chorus</div><nav><span>Leistungen</span><span>Projekte</span><span>Über mich</span><span>Kontakt</span></nav></header>
+<main><h1>Software, die einfach funktioniert.</h1>
+<p class="sub">Webanwendungen, Automatisierung und pragmatische KI für den Mittelstand in der Region Aachen.</p>
+<div class="act"><i></i>Erstgespräch vereinbaren</div></main>
+<div class="zones"><div class="zone"><small>01 — ENTWICKELN</small><b>Webapps &amp; KI-Funktionen</b><span>Automatisierung, Webseiten</span></div>
+<div class="zone"><small>02 — BERATEN</small><b>Architektur &amp; KI-Beratung</b><span>Reviews, Technologiewahl</span></div>
+<div class="zone"><small>03 — BEGLEITEN</small><b>Ihr Team verstärken</b><span>Frontend-Lead, KI im Team</span></div></div>
+</body></html>

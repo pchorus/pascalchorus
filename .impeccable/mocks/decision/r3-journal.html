@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Arbeitsjournal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4F1EA;--ink:#1D2433;--red:#D9532B;--rule:#C9C3B5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;
+background:var(--paper);background-image:linear-gradient(rgba(29,36,51,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(29,36,51,.055) 1px,transparent 1px);background-size:24px 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:30px 72px;border-bottom:1.5px solid var(--ink)}
+.brand{font-weight:700;font-size:24px}
+.brand small{font-weight:400;color:#5a6070;margin-left:10px;font-size:17px}
+nav{display:flex;gap:36px;font-size:18px;font-weight:500}
+main{display:grid;grid-template-columns:7fr 5fr;gap:72px;padding:84px 72px 0}
+h1{font-weight:700;font-size:84px;line-height:1;letter-spacing:-.025em}
+h1 u{text-decoration:none;background:linear-gradient(transparent 78%,rgba(217,83,43,.85) 78%,rgba(217,83,43,.85) 90%,transparent 90%)}
+.sub{font-size:22px;line-height:1.5;max-width:34ch;margin:36px 0 44px;color:#3a4152}
+.btn{display:inline-flex;gap:14px;background:var(--ink);color:var(--paper);padding:20px 30px;font-size:21px;font-weight:600;border-radius:2px}
+.alt{margin-left:28px;font-size:20px;font-weight:600;border-bottom:2px solid var(--red);padding-bottom:3px}
+.journal{background:#FBF9F4;border:1.5px solid var(--ink);box-shadow:8px 10px 0 -2px rgba(29,36,51,.08);padding:28px 32px}
+.journal h2{font-family:"JetBrains Mono";font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;border-bottom:1.5px solid var(--ink);padding-bottom:12px;margin-bottom:6px;display:flex;justify-content:space-between}
+.e{display:grid;grid-template-columns:118px 1fr;gap:16px;padding:16px 0;border-bottom:1px dashed var(--rule)}
+.e time{font-family:"JetBrains Mono";font-size:15px;color:#5a6070;padding-top:4px}
+.e p{font-size:21px;line-height:1.3;font-weight:500}
+.e.now time{color:var(--red);font-weight:500}
+.e.now p{font-weight:700}
+.e.now p span{border-bottom:3px solid var(--red)}
+</style></head><body>
+<header><div class="brand">Pascal Chorus<small>Software · Herzogenrath</small></div><nav><span>Leistungen</span><span>Projekte</span><span>Über mich</span><span>Kontakt</span></nav></header>
+<main><section><h1>Software, auf die Ihr Betrieb <u>bauen kann.</u></h1>
+<p class="sub">Ich entwickle Webanwendungen, automatisiere Abläufe und setze KI dort ein, wo sie sich lohnt – persönlich, in der Region Aachen.</p>
+<span class="btn">Erstgespräch vereinbaren →</span><span class="alt">Leistungen</span></section>
+<aside class="journal"><h2><span>Arbeitsjournal</span><span>P. Chorus</span></h2>
+<div class="e"><time>2005</time><p>Erste Zeilen Unternehmenssoftware in C++, INFORM Aachen</p></div>
+<div class="e"><time>2009</time><p>Master Artificial Intelligence, Maastricht</p></div>
+<div class="e"><time>2021–2025</time><p>Dokumentenstrecke für ein regionales Bankhaus – vier Jahre produktiv</p></div>
+<div class="e"><time>2017–heute</time><p>Webanwendungen mit Angular, Vue und Django</p></div>
+<div class="e now"><time>Heute</time><p><span>Ihr Projekt?</span></p></div>
+</aside></main>
+</body></html>

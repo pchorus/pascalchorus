@@ -1,0 +1,15 @@
+[build]
+command = "npm run generate"
+# Auf Netlify erkennt Nuxt die Umgebung (NETLIFY=true) und schreibt nach dist/, nicht nach .output/public.
+publish = "dist"
+
+[build.environment]
+NODE_VERSION = "24"
+
+[[headers]]
+for = "/_nuxt/*"
+[headers.values]
+Cache-Control = "public, max-age=31536000, immutable"
+
+# Die Plausible-Weiterleitungen stehen in public/_redirects, nicht hier: Nuxt erzeugt dort eine
+# Sammelregel „/* /404.html 404“, und Netlify wertet _redirects vor den Regeln dieser Datei aus.

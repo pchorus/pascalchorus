@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Standard – Skizze</title>
+<style>
+  :root { --ink:#111827; --muted:#6B7280; --blue:#1D4ED8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1440px; height:900px; overflow:hidden; background:#fff; color:var(--ink); font-family:-apple-system, "Helvetica Neue", Arial, sans-serif; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:28px 120px; }
+  .brand { font-weight:700; font-size:22px; }
+  nav { display:flex; gap:36px; font-size:16px; color:var(--muted); align-items:center; }
+  nav .btn { background:var(--blue); color:#fff; padding:10px 18px; border-radius:8px; }
+  .hero { padding:110px 120px 0; max-width:1100px; }
+  h1 { font-size:76px; line-height:1.05; letter-spacing:-.025em; font-weight:700; }
+  .sub { font-size:22px; color:var(--muted); margin:28px 0 40px; max-width:40ch; line-height:1.5; }
+  .actions { display:flex; gap:16px; }
+  .primary { background:var(--blue); color:#fff; padding:18px 30px; border-radius:10px; font-size:22px; font-weight:600; }
+  .secondary { border:1px solid #D1D5DB; padding:18px 30px; border-radius:10px; font-size:22px; font-weight:600; }
+  .cards { position:absolute; left:120px; right:120px; top:660px; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .card { border:1px solid #E5E7EB; border-radius:14px; padding:28px; height:220px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .card .ic { width:44px; height:44px; border-radius:10px; background:#EFF6FF; margin-bottom:18px; }
+  .card b { font-size:26px; display:block; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:16px; line-height:1.5; }
+</style>
+</head>
+<body>
+<header><div class="brand">Pascal Chorus</div><nav><span>Leistungen</span><span>Projekte</span><span>Über mich</span><span class="btn">Kontakt</span></nav></header>
+<section class="hero">
+  <h1>Software-Entwicklung und KI-Beratung für den Mittelstand</h1>
+  <p class="sub">Individuelle Webanwendungen, Prozessautomatisierung und pragmatische KI – aus der Region Aachen.</p>
+  <div class="actions"><span class="primary">Projekt anfragen</span><span class="secondary">Leistungen ansehen</span></div>
+</section>
+<div class="cards">
+  <div class="card"><div class="ic"></div><b>Entwickeln</b><p>Webseiten, Webapps, Automatisierung und KI-Funktionen.</p></div>
+  <div class="card"><div class="ic"></div><b>Beraten</b><p>Architektur, Reviews und KI-Beratung.</p></div>
+  <div class="card"><div class="ic"></div><b>Begleiten</b><p>Verstärkung für Ihr Entwicklungsteam.</p></div>
+</div>
+</body>
+</html>

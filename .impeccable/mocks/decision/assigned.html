@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Kursbuch – Skizze</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#F6F6F3; --ink:#141414; --red:#D52B1E; --rule:#8A8A85; --u:8px; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1440px; height:900px; overflow:hidden; background:var(--paper); color:var(--ink);
+         font-family:Barlow, system-ui, sans-serif; font-variant-numeric:tabular-nums; }
+  header { display:grid; grid-template-columns:repeat(12,1fr); column-gap:24px; padding:28px 64px 18px;
+           border-bottom:2px solid var(--ink); align-items:baseline; }
+  .brand { grid-column:1/5; font-family:"Barlow Semi Condensed"; font-weight:700; font-size:26px; letter-spacing:.01em; }
+  .brand span { color:var(--rule); font-weight:500; }
+  nav { grid-column:5/13; display:flex; justify-content:flex-end; gap:36px; font-size:16px; font-weight:500; }
+  nav a { color:inherit; text-decoration:none; }
+  nav .idx { color:var(--rule); margin-right:6px; }
+  main { display:grid; grid-template-columns:repeat(12,1fr); column-gap:24px; padding:56px 64px 0; }
+  .lead { grid-column:1/7; }
+  .kicker { font-family:"Barlow Semi Condensed"; font-weight:600; font-size:15px; letter-spacing:.14em; text-transform:uppercase;
+            border-top:2px solid var(--ink); padding-top:10px; display:flex; justify-content:space-between; }
+  h1 { font-family:"Barlow Semi Condensed"; font-weight:700; font-size:118px; line-height:.92; letter-spacing:-.02em; margin:36px 0 34px; }
+  .sub { font-size:22px; line-height:1.4; max-width:30ch; margin-bottom:40px; }
+  .cta { display:inline-flex; align-items:center; gap:14px; }
+  .badge { background:var(--red); color:#fff; font-family:"Barlow Semi Condensed"; font-weight:700; font-size:24px;
+           padding:14px 26px; border-radius:999px; }
+  .cta small { font-size:16px; color:#555; }
+  .board { grid-column:8/13; border-top:6px solid var(--ink); }
+  .board h2 { font-family:"Barlow Semi Condensed"; font-weight:700; font-size:30px; padding:14px 0 10px; border-bottom:2px solid var(--ink);
+              display:flex; justify-content:space-between; }
+  .board h2 em { font-style:normal; color:var(--rule); font-weight:500; font-size:18px; align-self:end; }
+  .row { display:grid; grid-template-columns:56px 1fr; gap:16px; padding:16px 0; border-bottom:1px solid var(--rule); align-items:start; }
+  .line { width:48px; height:48px; border-radius:50%; border:3px solid var(--ink); display:grid; place-items:center;
+          font-family:"Barlow Semi Condensed"; font-weight:700; font-size:24px; }
+  .row h3 { font-family:"Barlow Semi Condensed"; font-weight:700; font-size:28px; line-height:1; margin-bottom:6px; }
+  .stops { font-size:15px; color:#444; display:flex; flex-wrap:wrap; gap:4px 10px; }
+  .stops span::before { content:"○ "; color:var(--rule); }
+  .live { margin-top:18px; background:var(--red); color:#fff; padding:16px 18px; display:grid; grid-template-columns:1fr auto; gap:4px 16px; }
+  .live b { font-family:"Barlow Semi Condensed"; font-size:24px; }
+  .live .t { font-family:"Barlow Semi Condensed"; font-weight:700; font-size:24px; text-align:right; }
+  .live small { font-size:14px; grid-column:1/3; opacity:.9; }
+  .route { position:absolute; left:64px; right:64px; bottom:46px; height:4px; background:var(--ink); }
+  .route i { position:absolute; top:-8px; width:20px; height:20px; border-radius:50%; background:var(--paper); border:4px solid var(--ink); }
+  .route i.on { background:var(--red); border-color:var(--red); }
+  .route label { position:absolute; top:22px; font-family:"Barlow Semi Condensed"; font-weight:600; font-size:16px; letter-spacing:.06em; text-transform:uppercase; transform:translateX(-30%); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Pascal Chorus <span>· Software, Aachen</span></div>
+  <nav>
+    <a href="#"><span class="idx">01</span>Leistungen</a>
+    <a href="#"><span class="idx">02</span>Projekte</a>
+    <a href="#"><span class="idx">03</span>Über mich</a>
+    <a href="#"><span class="idx">04</span>Kontakt</a>
+  </nav>
+</header>
+<main>
+  <section class="lead">
+    <div class="kicker"><span>Software-Entwicklung · Beratung</span><span>Region Aachen</span></div>
+    <h1>Software, die verlässlich läuft.</h1>
+    <p class="sub">Individuelle Webanwendungen und pragmatische KI für den Mittelstand. Seit 20 Jahren, persönlich vor Ort.</p>
+    <div class="cta"><span class="badge">Erstgespräch vereinbaren →</span><small>kostenlos &amp; unverbindlich</small></div>
+  </section>
+  <aside class="board">
+    <h2>Linien <em>gültig ab 2027</em></h2>
+    <div class="row"><div class="line">1</div><div><h3>Entwickeln</h3><div class="stops"><span>Webseiten</span><span>Webapps</span><span>Automatisierung</span><span>KI-Funktionen</span></div></div></div>
+    <div class="row"><div class="line">2</div><div><h3>Beraten</h3><div class="stops"><span>Architektur</span><span>Reviews</span><span>KI-Beratung</span></div></div></div>
+    <div class="row"><div class="line">3</div><div><h3>Begleiten</h3><div class="stops"><span>Teamverstärkung</span><span>Frontend-Lead</span><span>KI im Team</span></div></div></div>
+    <div class="live"><b>Dokumentenstrecke · Regionales Bankhaus</b><span class="t">4 Jahre</span><small>in Betrieb 05/2021 – 04/2025 · Anforderung bis Betrieb aus einer Hand</small></div>
+  </aside>
+</main>
+<div class="route">
+  <i style="left:0%" class="on"></i><label style="left:0%">Analyse</label>
+  <i style="left:33%"></i><label style="left:33%">Vorschlag</label>
+  <i style="left:66%"></i><label style="left:66%">Umsetzung</label>
+  <i style="left:calc(100% - 20px)"></i><label style="left:96%">Betrieb</label>
+</div>
+</body>
+</html>
