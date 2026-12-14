@@ -1,5 +1,5 @@
 /**
- * Plausible Analytics (Plausible Cloud), über Netlify auf pascalchorus.de geleitet (siehe netlify.toml).
+ * Plausible Analytics (Plausible Cloud), über Netlify auf pascalchorus.de geleitet (siehe public/_redirects).
  * Nur im Produktions-Build aktiv: Netlify setzt CONTEXT=production; lokal und in Deploy-Previews
  * wird kein Skript eingebunden. Zum lokalen Testen: CONTEXT=production npm run generate.
  */

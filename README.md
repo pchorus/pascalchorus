@@ -19,7 +19,7 @@ npm run dev        # http://localhost:3000
 npm test           # Unit-Tests der Komponenten (Vitest + @nuxt/test-utils)
 npm run lint       # Oxlint
 npm run format     # Oxfmt
-npm run generate   # statischer Build nach .output/public
+npm run generate   # statischer Build nach .output/public (auf Netlify nach dist/)
 ```
 
 ## Struktur

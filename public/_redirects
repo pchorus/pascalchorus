@@ -1,0 +1,5 @@
+# Plausible Analytics über die eigene Domain (Proxy). Nuxt hängt beim Netlify-Build seine eigenen
+# Regeln (u. a. „/* /404.html 404“) hinter diese Zeilen an; die Reihenfolge ist wichtig.
+# Die Skript-ID stammt aus Plausible: Site settings > General > Tracking (Snippet „pa-….js“).
+/p/script.js  https://plausible.io/js/pa-P2pePX_JQqOOz-mFp_Z16.js  200
+/p/api/event  https://plausible.io/api/event  200
